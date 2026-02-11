@@ -1,0 +1,75 @@
+<main>
+
+    <!-- page-title-area start -->
+    <div class="page-title-area">
+        <div class="breadcrumb-wrapper" data-background="assets/img/page-title/page-title-bg.jpg">
+            <div class="container">
+                <div class="breadcrumb-content text-center">
+                    <h2 class="breadcrumb-title">Our Blogs</h2>
+                    <ul class="breadcrumb-menu">
+                        <li><a (click)="gotoHome()">Home</a></li>
+                        <li><a (click)="gotoBlogs()">Blogs</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- page-title-area end -->
+
+    <!-- ht-blog-section start -->
+    <section class="ht-blog-section pt-140 pt-lg-100 pb-120 pb-lg-45">
+        <div class="container-fluid ">
+            <div class="row align-items-center">
+                <div class="col-lg-6" *ngFor="let blog of blogs">
+                    <div class="blog-six">
+                        <div class="blog-thumb">
+                            <a (click)="gotoBlogsDetails(blog.slug)" class="blog-date">{{blog.date}}</a>
+                            <img [src]="blog.image" alt="blog">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <a (click)="gotoBlogsDetails(blog.slug)">{{blog.author}}</a>
+                                <span class="divider"></span>
+                                <a (click)="gotoBlogsDetails(blog.slug)">{{blog.category}}</a>
+                            </div>
+                            <h3 class="blog-title"><a (click)="gotoBlogsDetails(blog.slug)">{{blog.title}}</a>
+                            </h3>
+                            <a class="blog-btn" (click)="gotoBlogsDetails(blog.slug)"><img
+                                    src="assets/img/icon/arrow-2.svg" alt="arrow"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ht-blog-section end -->
+
+
+
+    <!-- ht-cta start -->
+    <div class="bg-cta-section-2 pt-80 pb-70" data-background="assets/img/bg/bg-3.jpg">
+        <div class="container-fluid">
+            <div class="cta-bg-3">
+                <div class="row align-items-center justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <div class="title-two text-lg-start text-center">
+                            <h2 class="title text-white mb-45">Want to collaborate? Here's how we work.</h2>
+                            <p class="opacity-75 text-white">If you have questions, feel free to contact our
+                                expert for assistance.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 text-lg-end text-center">
+                        <div class="video-wrap-3">
+                            <img class="back-shape" src="assets/img/shape/shape-21.png" alt="sticker">
+                            <a href="contact.html" class="popup-video"><img src="assets/img/icon/icon-39.svg"
+                                    alt="play"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ht-cta end -->
+
+
+</main>

@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Stefan Jong",
+        "feedback": "Sameer's media buying strategy transformed our ROI. The precision targeting in the Swiss market was exactly what we needed.",
+        "avatar": "assets/img/media/media-28.jpg",
+        "country": "assets/img/media/media-30.jpg",
+        "rating": 5
+    },
+    {
+        "id": 2,
+        "name": "Rodela Jahan",
+        "feedback": "Incredible knowledge of Meta and TikTok ads. Our conversion rates increased by 40% within the first two months of collaboration.",
+        "avatar": "assets/img/media/media-29.jpg",
+        "country": "assets/img/media/media-31.jpg",
+        "rating": 5
+    },
+    {
+        "id": 3,
+        "name": "Alex Thompson",
+        "feedback": "The most professional media buyer I have worked with. His data-driven approach removes all the guesswork from scaling.",
+        "avatar": "assets/img/media/media-28.jpg",
+        "country": "assets/img/media/media-31.jpg",
+        "rating": 5
+    }
+]

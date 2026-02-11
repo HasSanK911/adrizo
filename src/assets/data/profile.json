@@ -1,0 +1,77 @@
+{
+    "name": "Sameer Khan",
+   
+    "contact": {
+        "email": "contact@adrizo.com",
+        "phone": "+92 342 0728296",
+        "location": "Pakistan"
+    },
+    "socials": {
+        "linkedin": "https://www.linkedin.com/in/sameer-khan-2358a9248?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "meta": "https://meta.com",
+        "tiktok": "https://tiktok.com",
+        "adsense": "https://adsense.google.com"
+    },
+    "specializations": [
+        "Meta Ads",
+        "TikTok Ads",
+        "Google Ads",
+        "Adsense",
+        "Media Buying"
+    ],
+    "experience": [
+        {
+            "role": "Ads Specialist",
+            "company": "TikTok for Business",
+            "type": "Freelance",
+            "duration": "Apr 2025 - Present",
+            "location": "Remote",
+            "description": "Tiktok Marketing and performance optimization."
+        },
+        {
+            "role": "Media Buyer",
+            "company": "Adrizo",
+            "type": "Full-time",
+            "duration": "Aug 2024 - Present",
+            "location": "Remote",
+            "description": "Managing high-scale media buying campaigns for USA and Swiss markets."
+        },
+        {
+            "role": "Media Manager",
+            "company": "ADSENSE",
+            "type": "Freelance",
+            "duration": "Sep 2021 - Present",
+            "location": "Remote",
+            "description": "Media Buying, Google Ads and performance tracking."
+        },
+        {
+            "role": "Ads Specialist",
+            "company": "Meta",
+            "type": "Freelance",
+            "duration": "Jun 2019 - Present",
+            "location": "Remote",
+            "description": "Advertising and Facebook Ads Manager."
+        }
+    ],
+    "education": [
+        {
+            "degree": "Bachelor of Computer Science",
+            "field": "Computer Science",
+            "institution": "CECOS University of Information Technology and Emerging Sciences",
+            "duration": "Aug 2020 - Nov 2024"
+        }
+    ],
+    "skills": [
+        "Tiktok Marketing",
+        "Facebook Ads Manager",
+        "Media Buying",
+        "Google Ads",
+        "Advertising",
+        "Web Development",
+        "Software Development",
+        "Angular",
+        "Front-End Development",
+        "UI/UX",
+        "Web Design"
+    ]
+}

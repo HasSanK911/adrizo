@@ -1,0 +1,172 @@
+[
+    {
+        "id": 1,
+        "slug": "mastering-meta-ads-for-high-roi",
+        "title": "Mastering Meta Ads for High ROI",
+        "author": "Sameer Khan",
+        "date": "Feb 10, 2026",
+        "category": "Paid Social",
+        "excerpt": "Learn the core strategies for scaling your Meta Ads campaigns while maintaining a healthy ROI.",
+        "content": "Scaling Meta Ads requires a balance between creative testing and audience optimization. In this post, we dive deep into how to leverage CBO and ABO for maximum effect. Dynamic creative testing and strategic bid management are key components of a successful scaling strategy.",
+        "image": "assets/img/blog/blog-1.jpg",
+        "tags": [
+            "Marketing",
+            "Meta Ads",
+            "ROI"
+        ],
+        "quote": "PPC is a fine-tuned engine, driving business growth with strategic care."
+    },
+    {
+        "id": 2,
+        "slug": "rise-of-tiktok-marketing-2026",
+        "title": "The Rise of TikTok Marketing in 2026",
+        "author": "Sameer Khan",
+        "date": "Feb 5, 2026",
+        "category": "TikTok",
+        "excerpt": "TikTok has become the go-to platform for viral marketing. Here is how you can capitalize on its growth.",
+        "content": "TikTok's algorithm favors authentic content. To succeed, brands must move away from traditional 'polished' ads and focus on user-generated content styles. Short-form video is the king of engagement in 2026.",
+        "image": "assets/img/blog/blog-2.jpg",
+        "tags": [
+            "TikTok",
+            "Viral Marketing",
+            "Social Media"
+        ],
+        "quote": "TikTok isn't just an app; it's the future of visual storytelling."
+    },
+    {
+        "id": 3,
+        "slug": "google-ads-vs-meta-comparison",
+        "title": "Google Ads vs. Meta: Which is Right for You?",
+        "author": "Sameer Khan",
+        "date": "Jan 28, 2026",
+        "category": "Strategy",
+        "excerpt": "A comparison between the two giants of digital advertising and how to choose the right one for your goals.",
+        "content": "Search intent vs. audience interest. Google Ads captures people looking for solutions, while Meta Ads targets people based on their interests. A multi-channel approach often yields the best results.",
+        "image": "assets/img/blog/blog-3.jpg",
+        "tags": [
+            "Google Ads",
+            "Meta",
+            "Comparison"
+        ],
+        "quote": "The best platform is the one where your audience is most active."
+    },
+    {
+        "id": 4,
+        "slug": "optimizing-landing-pages-conversions",
+        "title": "Optimizing Landing Pages for Better Conversions",
+        "author": "Sameer Khan",
+        "date": "Jan 20, 2026",
+        "category": "CRO",
+        "excerpt": "Your ads are getting clicks, but are they getting sales? Learn how to optimize your landing page for conversions.",
+        "content": "A high-converting landing page needs a clear value proposition, social proof, and a single call to action. We analyze top-performing pages in the niche to understand what makes them tick.",
+        "image": "assets/img/blog/blog-4.jpg",
+        "tags": [
+            "CRO",
+            "Landing Page",
+            "Optimization"
+        ],
+        "quote": "Conversion is the ultimate metric of marketing success."
+    },
+    {
+        "id": 5,
+        "slug": "media-buying-us-market-tips",
+        "title": "Media Buying in the US Market: Tips and Tricks",
+        "author": "Sameer Khan",
+        "date": "Jan 12, 2026",
+        "category": "Media Buying",
+        "excerpt": "The US market is highly competitive. Here is how to navigate it as a media buyer.",
+        "content": "Targeting the USA requires specific strategies due to high CPMs. Focus on long-tail audiences and highly relevant creative to stand out in the crowded marketplace.",
+        "image": "assets/img/blog/blog-5.jpg",
+        "tags": [
+            "Media Buying",
+            "US Market",
+            "Ads"
+        ],
+        "quote": "The US market demands precision and creativity."
+    },
+    {
+        "id": 6,
+        "slug": "understanding-cpl-and-cpa-affiliate",
+        "title": "Understanding CPL and CPA in Affiliate Marketing",
+        "author": "Sameer Khan",
+        "date": "Jan 5, 2026",
+        "category": "Affiliate Marketing",
+        "excerpt": "Clear up the confusion between Cost Per Lead and Cost Per Acquisition.",
+        "content": "Affiliate marketers often switch between CPL and CPA models. Understanding the risk profile of each is crucial for long-term profitability and sustainable growth.",
+        "image": "assets/img/blog/blog-6.jpg",
+        "tags": [
+            "Affiliate",
+            "CPL",
+            "CPA"
+        ],
+        "quote": "Data-driven decisions are the heart of affiliate marketing."
+    },
+    {
+        "id": 7,
+        "slug": "retargeting-strategies-that-work",
+        "title": "Retargeting Strategies That Actually Work",
+        "author": "Sameer Khan",
+        "date": "Dec 28, 2025",
+        "category": "Retargeting",
+        "excerpt": "Stop losing potential customers. Implement these retargeting flows to bring them back.",
+        "content": "The rule of seven states that a prospect needs to see your brand seven times before buying. Retargeting is how you achieve those touchpoints affordably and effectively.",
+        "image": "assets/img/blog/blog-7.jpg",
+        "tags": [
+            "Retargeting",
+            "Conversion",
+            "Marketing"
+        ],
+        "quote": "Retargeting is the art of staying top-of-mind."
+    },
+    {
+        "id": 8,
+        "slug": "importance-of-creative-modern-advertising",
+        "title": "The Importance of Creative in Modern Advertising",
+        "author": "Sameer Khan",
+        "date": "Dec 20, 2025",
+        "category": "Creative",
+        "excerpt": "Why your ad creative is the new 'targeting' in digital marketing.",
+        "content": "As platforms move towards more automated targeting, the creative becomes the primary lever for performance. Here is how to build winning ads that resonate with users.",
+        "image": "assets/img/blog/blog-8.jpg",
+        "tags": [
+            "Creative",
+            "Ads",
+            "Design"
+        ],
+        "quote": "Your creative is the messenger of your brand."
+    },
+    {
+        "id": 9,
+        "slug": "scaling-100-to-10000-per-day",
+        "title": "Scaling From $100 to $10,000 Per Day",
+        "author": "Sameer Khan",
+        "date": "Dec 12, 2025",
+        "category": "Scaling",
+        "excerpt": "The technical steps to scale your successful campaigns without breaking the algorithm.",
+        "content": "Scaling isn't just about increasing the budget. It's about infrastructure, horizontal scaling, and maintaining creative freshness as you grow.",
+        "image": "assets/img/blog/blog-9.jpg",
+        "tags": [
+            "Scaling",
+            "Growth",
+            "Budget"
+        ],
+        "quote": "Scaling is a journey, not just a number."
+    },
+    {
+        "id": 10,
+        "slug": "marketing-trends-to-watch-2026",
+        "title": "Marketing Trends to Watch in 2026",
+        "author": "Sameer Khan",
+        "date": "Dec 5, 2025",
+        "category": "Trends",
+        "excerpt": "Stay ahead of the competition by knowing what is coming next in digital marketing.",
+        "content": "From AI-generated creative to the shift towards privacy-first tracking, we look at the major trends shaping the marketing landscape this year and beyond.",
+        "image": "assets/img/blog/blog-10.jpg",
+        "tags": [
+            "Trends",
+            "2026",
+            "AI"
+        ],
+        "quote": "The future of marketing belongs to the adaptable."
+    }
+]

@@ -1,0 +1,105 @@
+<main>
+
+    <!-- page-title-area start -->
+    <div class="page-title-area">
+        <div class="breadcrumb-wrapper" data-background="assets/img/page-title/page-title-bg.jpg">
+            <div class="container">
+                <div class="breadcrumb-content text-center">
+                    <h2 class="breadcrumb-title">Blog Details</h2>
+                    <ul class="breadcrumb-menu">
+                        <li><a (click)="gotoHome()">Home</a></li>
+                        <li><a (click)="gotoBlogs()">Blogs</a></li>
+                        <li><a (click)="gotoBlogsDetails()">Blog Details</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- page-title-area end -->
+
+    <!--blog-details-section start-->
+    <div class="blog-details-section pt-130 pt-lg-100 pb-95 pb-lg-40">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="blog-details-wrapper pe-xl-5 mb-45">
+                        <div class="blog-six classic-style bg-none" *ngIf="blog">
+                            <div class="blog-thumb">
+                                <img class="w-100" [src]="blog.image" alt="blog">
+                            </div>
+                            <div class="blog-content">
+                                <div class="blog-meta">
+                                    <a><i class="bi bi-person-fill"></i> {{blog.author}}</a>
+                                    <a><i class="bi bi-bookmark-check-fill"></i>
+                                        {{blog.category}}</a>
+                                    <a><i class="bi bi-chat-fill"></i> {{blog.date}}</a>
+                                </div>
+                                <h4 class="semi-title mb-20">{{blog.title}}</h4>
+                                <p>{{blog.content}}</p>
+                                <p class="pt-30 pb-30">{{blog.excerpt}}</p>
+                            </div>
+                        </div>
+
+                        <blockquote class="blockquote mb-30" *ngIf="blog.quote">
+                            <img src="assets/img/icon/icon-52.svg" alt="author">
+                            <p>"{{blog.quote}}"</p>
+                            <div class="blockquote-footer">
+                                {{blog.author}}
+                            </div>
+                        </blockquote>
+
+
+                        <p>{{blog.content}}</p>
+
+                        <div class="row media-content pt-30 mb-60">
+                            <div class="col-md-6">
+                                <div class="tagcloud mb-30" *ngIf="blog.tags">
+                                    <span>Tags :</span>
+                                    <a *ngFor="let tag of blog.tags">{{tag}}</a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 text-md-end text-center">
+                                <div class="team-social-2 mb-30">
+                                    <a href="#"><i class="bi bi-facebook"></i></a>
+                                    <a href="#"><i class="bi bi-twitter"></i></a>
+                                    <a href="#"><i class="bi bi-instagram"></i></a>
+                                    <a href="#"><i class="bi bi-youtube"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--blog-details-section end-->
+
+
+
+    <!-- ht-cta start -->
+    <div class="bg-cta-section-2 pt-80 pb-70" data-background="assets/img/bg/bg-3.jpg">
+        <div class="container-fluid">
+            <div class="cta-bg-3">
+                <div class="row align-items-center justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <div class="title-two text-lg-start text-center">
+                            <h2 class="title text-white mb-45">Want to collaborate? Here's how we work.</h2>
+                            <p class="opacity-75 text-white">If you have questions, feel free to contact our
+                                expert for assistance.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 text-lg-end text-center">
+                        <div class="video-wrap-3">
+                            <img class="back-shape" src="assets/img/shape/shape-21.png" alt="sticker">
+                            <a href="contact.html" class="popup-video"><img src="assets/img/icon/icon-39.svg"
+                                    alt="play"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ht-cta end -->
+
+
+</main>

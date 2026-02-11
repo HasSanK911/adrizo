@@ -1,0 +1,114 @@
+<header class="theme-main-menu theme-menu-two">
+    <div class="main-header-area pt-25 pb-15">
+        <div class="container-fluid">
+            <div class="row align-items-center justify-content-between">
+                <div class="col-md-auto col-6">
+                    <div class="logo-area">
+                        <a (click)="gotoHome()"><img src="assets/logos/lightlogo.png" alt="Header-logo"></a>
+                    </div>
+                </div>
+                <div class="col-md-auto d-lg-inline-flex align-items-center justify-content-center d-none">
+                    <div class="main-menu">
+                        <nav id="mobile-menu">
+                            <ul class="menu-list">
+                                <li>
+                                    <a (click)="gotoHome()">
+                                        Home
+                                    </a>
+                                </li>
+                                <li>
+                                    <a (click)="gotoBlogs()">
+                                        Blogs
+                                    </a>
+                                </li>
+                                <li>
+                                    <a (click)="gotoAboutUs()">About Us</a>
+                                </li>
+
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+                <div class="col-md-auto col-6">
+                    <div class="right-nav d-flex align-items-center justify-content-end">
+
+                        <div class="quote-btn d-lg-inline-block d-none">
+                            <a (click)="gotoContactUs()" class="ht-btn bs-style">Contact us</a>
+                        </div>
+                        <div class="hamburger-menu d-lg-none d-inline-flex">
+                            <div class="open-sidebar">
+                                <div class="bar-wrap">
+                                    <div class="bar-1"></div>
+                                    <div class="bar-2"></div>
+                                    <div class="bar-3"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- /.theme-main-menu -->
+</header>
+
+
+<div class="ht-menu-wrapper">
+    <div class="ht-menu-area">
+        <button class="ht-menu-toggle"><i class="bi bi-x-lg"></i></button>
+        <div class="mobile-logo">
+            <a href="index-2.html">
+                <img src="assets/logos/lightlogo.png" alt="logo">
+            </a>
+        </div>
+        <div class="mobile-menu-wrapper d-lg-none">
+            <div class="ht-mobile-menu">
+                <ul class="menu-list p-0">
+                    <li>
+                        <a (click)="gotoHome(); closeSidebar()" class="text-white d-block">Home</a>
+                    </li>
+                    <li>
+                        <a (click)="gotoBlogs(); closeSidebar()" class="text-white d-block">Blogs</a>
+                    </li>
+                    <li>
+                        <a (click)="gotoAboutUs(); closeSidebar()" class="text-white d-block">About Us</a>
+                    </li>
+                    <li>
+                        <a (click)="gotoContactUs(); closeSidebar()" class="text-white d-block">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="offset-widget mb-40">
+            <div class="info-widget">
+                <h4 class="offset-title mb-20">About Us</h4>
+                <p class="mb-30">
+                    But I must explain to you how all this mistaken idea of denouncing pleasure and
+                    praising pain was born and will give you a complete account of the system and
+                    expound the actual teachings of the great explore
+                </p>
+            </div>
+        </div>
+        <div class="offset-widget mb-30 pr-10">
+            <div class="info-widget info-widget2">
+                <h4 class="offset-title mb-20">Contact Info</h4>
+                <p>
+                    <i class="fal fa-address-book"></i>
+                    23/A, Miranda City Likaoli Prikano, Dope
+                </p>
+                <p>
+                    <i class="fal fa-phone"></i>
+                    +0989 7876 9865 9
+                </p>
+                <p>
+                    <i class="fal fa-envelope-open"></i>
+                    info&#64;example.com
+                </p>
+            </div>
+        </div>
+        <div class="login-btn text-center">
+            <a class="ht_btn w-100" href="login.html">Login</a>
+        </div>
+
+    </div>
+</div>
