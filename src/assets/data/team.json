@@ -12,9 +12,9 @@
     },
     {
         "id": 2,
-        "name": "Sarah Miller",
-        "designation": "Paid Search Expert",
-        "image": "assets/img/team/team-2.jpg",
+        "name": "",
+        "designation": "HR Manager",
+        "image": "assets/img/team/hr.png",
         "social": {
             "twitter": "#",
             "instagram": "#",
@@ -23,20 +23,9 @@
     },
     {
         "id": 3,
-        "name": "Michael Chen",
-        "designation": "Social Media Strategist",
-        "image": "assets/img/team/team-3.jpg",
-        "social": {
-            "twitter": "#",
-            "instagram": "#",
-            "facebook": "#"
-        }
-    },
-    {
-        "id": 4,
-        "name": "Emily Davis",
-        "designation": "Content Director",
-        "image": "assets/img/team/team-4.jpg",
+        "name": "",
+        "designation": "Manager",
+        "image": "assets/img/team/manager.png",
         "social": {
             "twitter": "#",
             "instagram": "#",
