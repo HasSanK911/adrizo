@@ -12,7 +12,7 @@
     },
     {
         "id": 2,
-        "name": "",
+        "name": "Shahbaz Qaiser",
         "designation": "HR Manager",
         "image": "assets/img/team/hr.png",
         "social": {
@@ -23,7 +23,7 @@
     },
     {
         "id": 3,
-        "name": "",
+        "name": "Muneeb Khattak",
         "designation": "Manager",
         "image": "assets/img/team/manager.png",
         "social": {
